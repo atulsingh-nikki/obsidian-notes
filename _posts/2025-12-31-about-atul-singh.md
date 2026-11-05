@@ -20,6 +20,95 @@ Think of this as my **"second brain"**—comprehensive explorations that help me
 - **Tooling**: Python (NumPy, PyTorch, OpenCV), C++17/20, CUDA, LaTeX
 - **Philosophy**: Deep understanding + mathematical rigor + accessible explanations
 
+## Professional Background
+
+My professional work connects computer vision, image and video processing, and performance-focused engineering. Alongside my technical writing, I've worked on practical algorithms for analyzing visual quality and improving video processing workflows.
+
+### Career Overview
+
+I'm a **Machine Learning and Computer Vision engineering leader based in Noida, India**, with **14+ years of experience** across Adobe, Microsoft, Amazon, and Interra Systems. My work spans production AI systems, image/video understanding, deep learning, generative AI, retrieval, GPU acceleration, and large-scale services—turning research-driven ideas into customer-facing products.
+
+#### Adobe — Senior Manager, Machine Learning
+**September 2024–present**
+
+- Lead a team of Machine Learning Engineers delivering research-to-product technology transfer for Adobe Digital Video & Audio, including **Object Masking and propagation in Premiere Pro**.
+- Partner with research, product, and engineering teams across geographies on initiatives including **Color Shot Matching and Creative AutoFrame**.
+
+#### Adobe — Senior Computer Scientist
+**October 2023–September 2024**
+
+- Worked as an individual contributor on AI-powered masking and selection in Premiere Pro, taking **Object Masking from Innovation Week to General Availability**.
+- Collaborated with Adobe Research and cross-geo stakeholders on integrated mask creation and propagation models and production-ready functionality.
+
+#### Microsoft — Senior Software Engineer
+**June 2021–October 2023**
+
+- Built AI-assisted suggestion workflows for **Microsoft Designer**, combining GPT interaction, relevant image retrieval, and contextual asset fusion to generate graphic designs from user prompts.
+- Owned a backend **.NET service deployed across 10+ regions, handling 10K+ requests per hour**, and filed a patent for automatic text-legibility improvement in generated designs.
+
+#### Adobe Systems — Computer Scientist 2
+**December 2019–June 2021**
+
+- Worked on the Render Core team, improving performance and stability across Adobe video products.
+- Improved the After Effects rendering pipeline and worked on porting CPU effects to GPU execution.
+
+#### Amazon — SDE II
+**November 2017–November 2019**
+
+- Developed computer vision solutions for text detection and recognition in seller-submitted documents, including image registration to improve image-based retrieval precision and recall.
+- Evaluated and integrated Abbyy FineReader Engine and designed a production computer vision service using **Docker and AWS Step Functions** within a highly available workflow.
+
+#### Adobe Systems — Computer Scientist
+**January 2017–October 2017**
+
+- Initiated an **ML-based Color Match** project to capture user color-grading behavior and improve video color correction and grading workflows.
+- Worked on Premiere Elements architecture and performance investigations, third-party library evaluation, and native QuickTime PNG support for Premiere Pro.
+
+#### Adobe Systems — Member of Technical Staff 2
+**September 2014–January 2017**
+
+- Implemented **Auto Pan & Zoom** using Motion and Opacity keyframes.
+- Designed a plugin-based Export and Share architecture and logic for selecting suitable export presets based on bitrate, resolution, and encoding quality.
+
+#### Interra Systems — Software Engineer
+**July 2012–September 2014**
+
+- Improved perceptual video quality algorithms, including blockiness detection in H.264 and MPEG-2 frames.
+- Designed digital filtering and spatial-pattern detection algorithms for video/image processing and low-level feature extraction.
+
+### Selected Professional Achievements
+
+- Launched **Premiere Pro Object Masking** from Innovation Week to General Availability.
+- **Third place, Amazon India Marketplace Hackathon:** Computer vision and deep-learning concept for product image cleanup.
+- **Honorable mention, Adobe Creative Cloud India Hackathon:** ML-based color correction and grading for video.
+- **Key Contributor Award:** MediaCore integration and native QuickTime PNG decoding support for MOV.
+- **Patent filed at Microsoft:** Automatic text-legibility improvement in graphic designs.
+- **Interra Colt Award 2013:** Most promising fresher from the 2012 batch.
+
+### Education
+
+**B.Tech in Computer Science — National Institute of Technology, Jalandhar**  
+2008–2012
+
+### Adobe Premiere Elements
+
+I worked as an **individual contributor on Adobe Premiere Elements**, contributing to video processing and product engineering.
+
+### Video Quality & Signal Processing
+
+My experience includes:
+
+- **Video quality assessment:** Developing and optimizing algorithms for blockiness, blurriness, and pixelation detection.
+- **Color and signal validation:** Designing efficient video signal-level and RGB gamut checks, including digital-filter-based gamut filtering.
+- **Photosensitive epilepsy risk detection:** Working on detection of flashing spatial patterns that may pose risks to people with photosensitive epilepsy.
+- **Edge detection:** Analyzing spatial- and frequency-domain approaches.
+- **Performance optimization:** Improving the efficiency of video quality-checking algorithms.
+- **Noise suppression:** Studying techniques such as anisotropic diffusion.
+
+These experiences shape the way I approach research and writing: understand the underlying mathematics, evaluate practical limitations, and consider the performance constraints of production systems.
+
+For my professional profile and career updates, visit [LinkedIn](https://www.linkedin.com/in/atulsingh7890/).
+
 ## What This Notebook Covers
 
 Over **94 technical posts** spanning 2013-2026, I've built a comprehensive technical curriculum covering:
