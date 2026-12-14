@@ -1560,7 +1560,7 @@
         "interactive"
       ],
       "group": "computer-vision",
-      "degree": 5
+      "degree": 6
     },
     {
       "id": "spherical-harmonics-fourier-analysis-on-the-sphere",
@@ -1576,6 +1576,21 @@
       ],
       "group": "computer-vision",
       "degree": 2
+    },
+    {
+      "id": "wan-2025-video-data-curation-pipeline",
+      "title": "Inside Wan (2025)'s Video Data Curation Pipeline: From Billions of Raw Clips to Frontier Diffusion Pretraining",
+      "tags": [
+        "computer-vision",
+        "deep-learning",
+        "video-generation",
+        "data-curation",
+        "diffusion",
+        "multimodal",
+        "interactive"
+      ],
+      "group": "computer-vision",
+      "degree": 1
     }
   ],
   "links": [
@@ -2150,6 +2165,10 @@
     {
       "source": "spherical-harmonics-fourier-analysis-on-the-sphere",
       "target": "from-red-circle-to-sphere-depth-normals-lighting"
+    },
+    {
+      "source": "wan-2025-video-data-curation-pipeline",
+      "target": "image-based-lighting-from-environment-maps-to-split-sum-pbr"
     }
   ]
 }

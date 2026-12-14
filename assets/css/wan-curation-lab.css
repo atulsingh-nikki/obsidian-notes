@@ -1,0 +1,220 @@
+.wan-lab {
+  --lab-border: #b7c3c0;
+  --lab-accent: #087e83;
+  --lab-surface: #f2f6f5;
+  --lab-panel: rgba(255, 255, 255, 0.72);
+  --lab-muted: #4b5d58;
+  --lab-text: #162220;
+  margin: 1.5rem 0 2rem;
+  letter-spacing: 0;
+}
+
+html.theme-dark .wan-lab {
+  --lab-border: #324340;
+  --lab-accent: #22b2b8;
+  --lab-surface: #141c1b;
+  --lab-panel: rgba(20, 28, 27, 0.75);
+  --lab-muted: #9eb3ae;
+  --lab-text: #e6efed;
+}
+
+@media (prefers-color-scheme: dark) {
+  html:not(.theme-light) .wan-lab {
+    --lab-border: #324340;
+    --lab-accent: #22b2b8;
+    --lab-surface: #141c1b;
+    --lab-panel: rgba(20, 28, 27, 0.75);
+    --lab-muted: #9eb3ae;
+    --lab-text: #e6efed;
+  }
+}
+
+.wan-lab fieldset {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.wan-lab legend {
+  font-size: 0.9rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.wan-lab__presets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-bottom: 0.75rem !important;
+}
+
+.wan-lab__preset {
+  padding: 0.38rem 0.68rem;
+  border: 1px solid var(--lab-border);
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-size: 0.82rem;
+  cursor: pointer;
+}
+
+.wan-lab__preset[aria-pressed="true"] {
+  background: var(--lab-accent);
+  border-color: var(--lab-accent);
+  color: #ffffff;
+}
+
+.wan-lab__preset:focus-visible {
+  outline: 2px solid var(--lab-accent);
+  outline-offset: 2px;
+}
+
+.wan-lab__stage {
+  border: 1px solid var(--lab-border);
+  background: var(--lab-surface);
+  padding: 0.55rem;
+}
+
+.wan-lab__scatter-canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  cursor: crosshair;
+}
+
+.wan-lab__legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem 0.95rem;
+  margin-top: 0.45rem;
+  padding-top: 0.45rem;
+  border-top: 1px solid var(--lab-border);
+  font-size: 0.75rem;
+  color: var(--lab-muted);
+}
+
+.wan-lab__legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.wan-lab__swatch {
+  display: inline-block;
+  width: 0.62rem;
+  height: 0.62rem;
+  border-radius: 50%;
+}
+
+.wan-lab__charts {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+  gap: 0.75rem;
+  margin-top: 0.75rem;
+}
+
+.wan-lab__card {
+  border: 1px solid var(--lab-border);
+  background: var(--lab-panel);
+  padding: 0.5rem 0.6rem;
+}
+
+.wan-lab__card-title {
+  font-size: 0.78rem;
+  font-weight: 700;
+  margin-bottom: 0.35rem;
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.wan-lab__card-sub {
+  font-weight: 400;
+  color: var(--lab-muted);
+  font-size: 0.72rem;
+}
+
+.wan-lab__card canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.wan-lab__controls {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.15rem;
+  padding: 0.9rem 0 0.6rem;
+}
+
+.wan-lab__slider-label {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+  font-size: 0.84rem;
+}
+
+.wan-lab output {
+  font-variant-numeric: tabular-nums;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.wan-lab input[type="range"] {
+  display: block;
+  width: 100%;
+  margin: 0.35rem 0 0.75rem;
+  accent-color: var(--lab-accent);
+}
+
+.wan-lab__toggles {
+  display: flex;
+  flex-direction: column;
+  gap: 0.42rem;
+}
+
+.wan-lab__toggle {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.83rem;
+  cursor: pointer;
+}
+
+.wan-lab__toggle input {
+  accent-color: var(--lab-accent);
+  margin: 0;
+}
+
+.wan-lab__readout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1.45fr);
+  gap: 0;
+  margin: 0.4rem 0 0;
+  border-top: 1px solid var(--lab-border);
+  font-size: 0.81rem;
+}
+
+.wan-lab__readout dt,
+.wan-lab__readout dd {
+  padding: 0.44rem 0;
+  margin: 0;
+  border-bottom: 1px solid var(--lab-border);
+  overflow-wrap: anywhere;
+}
+
+.wan-lab__readout dd {
+  text-align: right;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 620px) {
+  .wan-lab__charts,
+  .wan-lab__controls {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .wan-lab__readout {
+    font-size: 0.75rem;
+  }
+}

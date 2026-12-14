@@ -1512,8 +1512,8 @@
       "from-red-circle-to-sphere-depth-normals-lighting",
       "image-based-lighting-from-environment-maps-to-split-sum-pbr",
       "spherical-harmonics-fourier-analysis-on-the-sphere",
-      "channel-attention-deep-dive",
-      "classical-supervised-vision-backbones"
+      "wan-2025-video-data-curation-pipeline",
+      "channel-attention-deep-dive"
     ],
     "series": null
   },
@@ -2527,10 +2527,10 @@
     "related": [
       "image-based-lighting-from-environment-maps-to-split-sum-pbr",
       "spherical-harmonics-fourier-analysis-on-the-sphere",
+      "wan-2025-video-data-curation-pipeline",
       "depth-disparity-interactive",
       "about-atul-singh",
-      "canny-edge-detector-practice",
-      "channel-attention-deep-dive"
+      "canny-edge-detector-practice"
     ],
     "series": null
   },
@@ -2544,15 +2544,16 @@
       "hollywood-color-pipeline-dailies-di-show-lut"
     ],
     "backlinks": [
-      "spherical-harmonics-fourier-analysis-on-the-sphere"
+      "spherical-harmonics-fourier-analysis-on-the-sphere",
+      "wan-2025-video-data-curation-pipeline"
     ],
     "related": [
       "spherical-harmonics-fourier-analysis-on-the-sphere",
       "from-red-circle-to-sphere-depth-normals-lighting",
+      "wan-2025-video-data-curation-pipeline",
       "depth-disparity-interactive",
       "sdr-hdr-contrast-comparison",
-      "about-atul-singh",
-      "bitmap-gamut-precomputation"
+      "about-atul-singh"
     ],
     "series": null
   },
@@ -2568,10 +2569,26 @@
     "related": [
       "image-based-lighting-from-environment-maps-to-split-sum-pbr",
       "from-red-circle-to-sphere-depth-normals-lighting",
+      "wan-2025-video-data-curation-pipeline",
       "depth-disparity-interactive",
       "elementary-math-to-vision-algorithms",
-      "iitjee_math_to_vision_blog",
-      "about-atul-singh"
+      "iitjee_math_to_vision_blog"
+    ],
+    "series": null
+  },
+  "wan-2025-video-data-curation-pipeline": {
+    "title": "Inside Wan (2025)'s Video Data Curation Pipeline: From Billions of Raw Clips to Frontier Diffusion Pretraining",
+    "outlinks": [
+      "image-based-lighting-from-environment-maps-to-split-sum-pbr"
+    ],
+    "backlinks": [],
+    "related": [
+      "image-based-lighting-from-environment-maps-to-split-sum-pbr",
+      "spherical-harmonics-fourier-analysis-on-the-sphere",
+      "channel-attention-deep-dive",
+      "depth-disparity-interactive",
+      "depth-maps-computer-vision",
+      "different-types-of-attention"
     ],
     "series": null
   }
