@@ -1548,6 +1548,22 @@
       "degree": 2
     },
     {
+      "id": "evolution-of-deep-learning-data-curation-pipelines",
+      "title": "From Boltzmann Machines to Video Factories: How Deep Learning Data Curation Evolved into Models Training Models",
+      "tags": [
+        "deep-learning",
+        "data-curation",
+        "computer-vision",
+        "llm",
+        "video-generation",
+        "audio",
+        "multimodal",
+        "interactive"
+      ],
+      "group": "deep-learning",
+      "degree": 1
+    },
+    {
       "id": "image-based-lighting-from-environment-maps-to-split-sum-pbr",
       "title": "Image-Based Lighting: From a Single Point Light to Real-Time PBR Environments",
       "tags": [
@@ -1590,7 +1606,7 @@
         "interactive"
       ],
       "group": "computer-vision",
-      "degree": 1
+      "degree": 2
     }
   ],
   "links": [
@@ -2141,6 +2157,10 @@
     {
       "source": "how-vaes-avoid-computing-partition-function",
       "target": "why-discriminative-learning-came-first"
+    },
+    {
+      "source": "evolution-of-deep-learning-data-curation-pipelines",
+      "target": "wan-2025-video-data-curation-pipeline"
     },
     {
       "source": "image-based-lighting-from-environment-maps-to-split-sum-pbr",

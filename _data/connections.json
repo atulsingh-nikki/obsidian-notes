@@ -41,7 +41,7 @@
       "channel-attention-deep-dive",
       "depth-maps-computer-vision",
       "different-types-of-attention",
-      "image-matting-mask-edge-correction"
+      "evolution-of-deep-learning-data-curation-pipelines"
     ],
     "series": null
   },
@@ -55,7 +55,7 @@
       "channel-attention-deep-dive",
       "depth-maps-computer-vision",
       "different-types-of-attention",
-      "image-matting-mask-edge-correction"
+      "evolution-of-deep-learning-data-curation-pipelines"
     ],
     "series": null
   },
@@ -1413,7 +1413,7 @@
       "cross-attention-deep-dive",
       "depth-maps-computer-vision",
       "different-types-of-attention",
-      "global-attention-deep-dive"
+      "evolution-of-deep-learning-data-curation-pipelines"
     ],
     "series": {
       "name": "Stochastic Processes & Diffusion",
@@ -1509,11 +1509,11 @@
     ],
     "related": [
       "depth-maps-computer-vision",
+      "evolution-of-deep-learning-data-curation-pipelines",
       "from-red-circle-to-sphere-depth-normals-lighting",
       "image-based-lighting-from-environment-maps-to-split-sum-pbr",
       "spherical-harmonics-fourier-analysis-on-the-sphere",
-      "wan-2025-video-data-curation-pipeline",
-      "channel-attention-deep-dive"
+      "wan-2025-video-data-curation-pipeline"
     ],
     "series": null
   },
@@ -1527,9 +1527,9 @@
       "depth-disparity-interactive",
       "channel-attention-deep-dive",
       "different-types-of-attention",
+      "evolution-of-deep-learning-data-curation-pipelines",
       "image-matting-mask-edge-correction",
-      "local-windowed-attention-deep-dive",
-      "measuring-whether-attention-helps"
+      "local-windowed-attention-deep-dive"
     ],
     "series": null
   },
@@ -1542,10 +1542,10 @@
     "related": [
       "channel-attention-deep-dive",
       "different-types-of-attention",
+      "evolution-of-deep-learning-data-curation-pipelines",
       "local-windowed-attention-deep-dive",
       "measuring-whether-attention-helps",
-      "queries-keys-values-intuition",
-      "sam-sam2-sam3-evolution"
+      "queries-keys-values-intuition"
     ],
     "series": null
   },
@@ -1558,10 +1558,10 @@
     "related": [
       "channel-attention-deep-dive",
       "different-types-of-attention",
+      "evolution-of-deep-learning-data-curation-pipelines",
       "local-windowed-attention-deep-dive",
       "measuring-whether-attention-helps",
-      "queries-keys-values-intuition",
-      "spatial-attention-deep-dive"
+      "queries-keys-values-intuition"
     ],
     "series": null
   },
@@ -2527,10 +2527,26 @@
     "related": [
       "image-based-lighting-from-environment-maps-to-split-sum-pbr",
       "spherical-harmonics-fourier-analysis-on-the-sphere",
+      "evolution-of-deep-learning-data-curation-pipelines",
       "wan-2025-video-data-curation-pipeline",
       "depth-disparity-interactive",
-      "about-atul-singh",
-      "canny-edge-detector-practice"
+      "about-atul-singh"
+    ],
+    "series": null
+  },
+  "evolution-of-deep-learning-data-curation-pipelines": {
+    "title": "From Boltzmann Machines to Video Factories: How Deep Learning Data Curation Evolved into Models Training Models",
+    "outlinks": [
+      "wan-2025-video-data-curation-pipeline"
+    ],
+    "backlinks": [],
+    "related": [
+      "wan-2025-video-data-curation-pipeline",
+      "image-based-lighting-from-environment-maps-to-split-sum-pbr",
+      "spherical-harmonics-fourier-analysis-on-the-sphere",
+      "channel-attention-deep-dive",
+      "depth-disparity-interactive",
+      "depth-maps-computer-vision"
     ],
     "series": null
   },
@@ -2550,10 +2566,10 @@
     "related": [
       "spherical-harmonics-fourier-analysis-on-the-sphere",
       "from-red-circle-to-sphere-depth-normals-lighting",
+      "evolution-of-deep-learning-data-curation-pipelines",
       "wan-2025-video-data-curation-pipeline",
       "depth-disparity-interactive",
-      "sdr-hdr-contrast-comparison",
-      "about-atul-singh"
+      "sdr-hdr-contrast-comparison"
     ],
     "series": null
   },
@@ -2569,10 +2585,10 @@
     "related": [
       "image-based-lighting-from-environment-maps-to-split-sum-pbr",
       "from-red-circle-to-sphere-depth-normals-lighting",
+      "evolution-of-deep-learning-data-curation-pipelines",
       "wan-2025-video-data-curation-pipeline",
       "depth-disparity-interactive",
-      "elementary-math-to-vision-algorithms",
-      "iitjee_math_to_vision_blog"
+      "elementary-math-to-vision-algorithms"
     ],
     "series": null
   },
@@ -2581,14 +2597,16 @@
     "outlinks": [
       "image-based-lighting-from-environment-maps-to-split-sum-pbr"
     ],
-    "backlinks": [],
+    "backlinks": [
+      "evolution-of-deep-learning-data-curation-pipelines"
+    ],
     "related": [
+      "evolution-of-deep-learning-data-curation-pipelines",
       "image-based-lighting-from-environment-maps-to-split-sum-pbr",
       "spherical-harmonics-fourier-analysis-on-the-sphere",
       "channel-attention-deep-dive",
       "depth-disparity-interactive",
-      "depth-maps-computer-vision",
-      "different-types-of-attention"
+      "depth-maps-computer-vision"
     ],
     "series": null
   }
