@@ -27,6 +27,11 @@
         "topic": "Color / Imaging"
       },
       {
+        "title": "Koala-36M A Large-Scale Video Dataset Improving Consistency between Fine-Grained Conditions and Video Content",
+        "path": "Research/2025/Koala-36M A Large-Scale Video Dataset Improving Consistency between Fine-Grained Conditions and Video Content (2025).md",
+        "topic": "Other"
+      },
+      {
         "title": "MDP Multidimensional Vision Model Pruning with Latency Constraint",
         "path": "Research/2025/MDP Multidimensional Vision Model Pruning with Latency Constraint (2025).md",
         "topic": "Other"
@@ -37,9 +42,29 @@
         "topic": "Tracking"
       },
       {
+        "title": "OpenVid-1M A Large-Scale High-Quality Dataset for Text-to-Video Generation",
+        "path": "Research/2025/OpenVid-1M A Large-Scale High-Quality Dataset for Text-to-Video Generation (2025).md",
+        "topic": "Other"
+      },
+      {
         "title": "SigLIP 2 Multilingual Vision-Language Encoders with Improved Semantic Understanding Localization and Dense Features",
         "path": "Research/2025/SigLIP 2 Multilingual Vision-Language Encoders with Improved Semantic Understanding Localization and Dense Features (2025).md",
         "topic": "Segmentation"
+      },
+      {
+        "title": "V-JEPA 2 Self-Supervised Video Models Enable Understanding Prediction and Planning",
+        "path": "Research/2025/V-JEPA 2 Self-Supervised Video Models Enable Understanding Prediction and Planning (2025).md",
+        "topic": "Backbones / Representation"
+      },
+      {
+        "title": "Wan Open and Advanced Large-Scale Video Generative Models",
+        "path": "Research/2025/Wan Open and Advanced Large-Scale Video Generative Models (2025).md",
+        "topic": "Generative"
+      },
+      {
+        "title": "What If We Recaption Billions of Web Images with LLaMA-3 Recap-DataComp-1B",
+        "path": "Research/2025/What If We Recaption Billions of Web Images with LLaMA-3 Recap-DataComp-1B (2025).md",
+        "topic": "Other"
       }
     ],
     "2024": [
@@ -69,9 +94,29 @@
         "topic": "Other"
       },
       {
+        "title": "InternVid A Large-Scale Video-Text Dataset for Multimodal Understanding and Generation",
+        "path": "Research/2024/InternVid A Large-Scale Video-Text Dataset for Multimodal Understanding and Generation (2024).md",
+        "topic": "Other"
+      },
+      {
         "title": "MOTRv3 Scalable End-to-End Transformer-Based Multi-Object Tracking",
         "path": "Research/2024/MOTRv3 Scalable End-to-End Transformer-Based Multi-Object Tracking (2024).md",
         "topic": "Tracking"
+      },
+      {
+        "title": "MiraData A Large-Scale Video Dataset with Long Durations and Structured Captions",
+        "path": "Research/2024/MiraData A Large-Scale Video Dataset with Long Durations and Structured Captions (2024).md",
+        "topic": "Other"
+      },
+      {
+        "title": "Movie Gen A Cast of Media Foundation Models",
+        "path": "Research/2024/Movie Gen A Cast of Media Foundation Models (2024).md",
+        "topic": "Other"
+      },
+      {
+        "title": "Panda-70M Captioning 70M Videos with Multiple Cross-Modality Teachers",
+        "path": "Research/2024/Panda-70M Captioning 70M Videos with Multiple Cross-Modality Teachers (2024).md",
+        "topic": "Other"
       },
       {
         "title": "SAM 2 Segment Anything in Images and Videos",
@@ -146,6 +191,11 @@
         "topic": "Generative"
       },
       {
+        "title": "Improving Image Generation with Better Captions DALL-E 3",
+        "path": "Research/2023/Improving Image Generation with Better Captions DALL-E 3 (2023).md",
+        "topic": "Other"
+      },
+      {
         "title": "MOTRv2 Improved End-to-End Multi-Object Tracking with Transformers",
         "path": "Research/2023/MOTRv2 Improved End-to-End Multi-Object Tracking with Transformers (2023).md",
         "topic": "Tracking"
@@ -159,6 +209,11 @@
         "title": "OC-SORT Observation-Centric SORT",
         "path": "Research/2023/OC-SORT Observation-Centric SORT (2023).md",
         "topic": "Tracking"
+      },
+      {
+        "title": "PaLI A Jointly-Scaled Multilingual Language-Image Model and WebLI",
+        "path": "Research/2023/PaLI A Jointly-Scaled Multilingual Language-Image Model and WebLI (2023).md",
+        "topic": "Other"
       },
       {
         "title": "RDeAOT Recurrent Decoupling for Efficient Video Object Segmentation",
@@ -1571,5 +1626,5 @@
     "Segmentation",
     "Tracking"
   ],
-  "count": 298
+  "count": 309
 }
