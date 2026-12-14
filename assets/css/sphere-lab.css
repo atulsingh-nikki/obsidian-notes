@@ -1,0 +1,40 @@
+.sphere-lab {
+  --lab-border: #b7c3c0;
+  --lab-accent: #087e83;
+  margin: 1.5rem 0 2rem;
+  letter-spacing: 0;
+}
+.sphere-lab fieldset {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.sphere-lab legend { font-size: 0.9rem; font-weight: 700; margin-bottom: 0.5rem; }
+.sphere-lab__modes { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 0.75rem !important; }
+.sphere-lab__modes label { position: relative; padding: 0.4rem 0.7rem; border: 1px solid var(--lab-border); cursor: pointer; font-size: 0.85rem; }
+.sphere-lab__modes label:has(:checked) { background: var(--lab-accent); border-color: var(--lab-accent); color: white; }
+.sphere-lab__modes label:focus-within { outline: 2px solid var(--lab-accent); outline-offset: 3px; }
+.sphere-lab__modes input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.sphere-lab__viewport {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  position: relative;
+  background: #e8efed;
+  background-image: linear-gradient(#cedbd866 1px, transparent 1px), linear-gradient(90deg, #cedbd866 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+.sphere-lab__viewport canvas { display: block; width: 100%; height: 100%; cursor: crosshair; }
+.sphere-lab__status { position: absolute; inset: 1rem; margin: 0; color: #23332f; font-size: 0.9rem; }
+.sphere-lab__controls { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; padding: 1rem 0; }
+.sphere-lab__controls label { display: flex; justify-content: space-between; gap: 0.5rem; font-size: 0.85rem; }
+.sphere-lab output { font-variant-numeric: tabular-nums; min-width: 3.3em; text-align: right; }
+.sphere-lab input[type="range"] { display: block; width: 100%; margin: 0.4rem 0 0.85rem; accent-color: var(--lab-accent); }
+.sphere-lab__readout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); gap: 0; margin: 0; border-top: 1px solid var(--lab-border); font-size: 0.82rem; }
+.sphere-lab__readout dt, .sphere-lab__readout dd { padding: 0.5rem 0; margin: 0; border-bottom: 1px solid var(--lab-border); overflow-wrap: anywhere; }
+.sphere-lab__readout dd { text-align: right; font-family: monospace; font-variant-numeric: tabular-nums; }
+@media (max-width: 480px) {
+  .sphere-lab__controls { grid-template-columns: minmax(0, 1fr); gap: 0.5rem; }
+  .sphere-lab__modes label { padding: 0.35rem 0.5rem; }
+  .sphere-lab__readout { font-size: 0.75rem; }
+}
