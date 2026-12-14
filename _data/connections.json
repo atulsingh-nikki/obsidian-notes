@@ -36,12 +36,26 @@
     "outlinks": [],
     "backlinks": [],
     "related": [
+      "understanding-broadcasting-in-pytorch",
       "pytorch-indexing-slicing",
       "channel-attention-deep-dive",
       "depth-maps-computer-vision",
       "different-types-of-attention",
-      "image-matting-mask-edge-correction",
-      "local-windowed-attention-deep-dive"
+      "image-matting-mask-edge-correction"
+    ],
+    "series": null
+  },
+  "understanding-broadcasting-in-pytorch": {
+    "title": "Understanding Broadcasting in PyTorch: A Practical Guide to Tensor Shapes",
+    "outlinks": [],
+    "backlinks": [],
+    "related": [
+      "understanding-dim-in-pytorch",
+      "pytorch-indexing-slicing",
+      "channel-attention-deep-dive",
+      "depth-maps-computer-vision",
+      "different-types-of-attention",
+      "image-matting-mask-edge-correction"
     ],
     "series": null
   },
@@ -737,12 +751,12 @@
       "publishing-cadence-summary"
     ],
     "related": [
+      "understanding-broadcasting-in-pytorch",
       "understanding-dim-in-pytorch",
       "zeroing-model-weights-differentiability",
       "brownian-motion-diffusion-flow-models",
       "causal-attention-deep-dive",
-      "channel-attention-deep-dive",
-      "cross-attention-deep-dive"
+      "channel-attention-deep-dive"
     ],
     "series": null
   },
@@ -771,10 +785,10 @@
     "related": [
       "dijkstra-ml-uses",
       "hollywood-color-pipeline-dailies-di-show-lut",
+      "image-based-lighting-from-environment-maps-to-split-sum-pbr",
       "learning-rate-schedulers-intuitions",
       "taylor-series-expansion-intuition",
-      "what-is-a-hessian-matrix",
-      "evolution-of-optimization-from-equations-to-gradients"
+      "what-is-a-hessian-matrix"
     ],
     "series": null
   },
@@ -845,7 +859,8 @@
     "title": "How Cameras and Eyes See Light: From Spectra to Illuminants",
     "outlinks": [],
     "backlinks": [
-      "publishing-cadence-summary"
+      "publishing-cadence-summary",
+      "image-based-lighting-from-environment-maps-to-split-sum-pbr"
     ],
     "related": [
       "elementary-math-to-vision-algorithms",
@@ -1323,15 +1338,16 @@
     "title": "Measuring Contrast Between SDR and HDR Images: Bridging Dynamic Range Domains",
     "outlinks": [],
     "backlinks": [
-      "publishing-cadence-summary"
+      "publishing-cadence-summary",
+      "image-based-lighting-from-environment-maps-to-split-sum-pbr"
     ],
     "related": [
       "measuring-contrast-between-images",
       "understanding-color-contrast",
       "understanding-image-contrast",
       "comparing-contrast-across-different-images",
-      "image-matting-mask-edge-correction",
-      "understanding-color-balance"
+      "image-based-lighting-from-environment-maps-to-split-sum-pbr",
+      "image-matting-mask-edge-correction"
     ],
     "series": {
       "name": "The Contrast Masterclass",
@@ -1493,11 +1509,11 @@
     ],
     "related": [
       "depth-maps-computer-vision",
+      "from-red-circle-to-sphere-depth-normals-lighting",
+      "image-based-lighting-from-environment-maps-to-split-sum-pbr",
       "channel-attention-deep-dive",
       "classical-supervised-vision-backbones",
-      "different-types-of-attention",
-      "dino-self-distillation-no-labels-vision-transformers",
-      "generalist-multimodal-encoders"
+      "different-types-of-attention"
     ],
     "series": null
   },
@@ -1585,10 +1601,10 @@
     "related": [
       "matrix-determinants-leibniz-theorem",
       "bijective-functions-invertibility",
+      "from-red-circle-to-sphere-depth-normals-lighting",
       "what-is-a-hessian-matrix",
       "curse-of-dimensionality",
-      "evolution-of-optimization-from-equations-to-gradients",
-      "kalman-filter-derivation"
+      "evolution-of-optimization-from-equations-to-gradients"
     ],
     "series": null
   },
@@ -1681,7 +1697,8 @@
     "title": "Hollywood Color Pipeline: From Dailies to DI (and Why Show LUT Is the Film's Visual DNA)",
     "outlinks": [],
     "backlinks": [
-      "publishing-cadence-summary"
+      "publishing-cadence-summary",
+      "image-based-lighting-from-environment-maps-to-split-sum-pbr"
     ],
     "related": [
       "understanding-aces-scene-referred-workflows",
@@ -1701,8 +1718,8 @@
       "learning-rate-schedulers-intuitions",
       "machine-learning-paradigms-distributions-vs-functions",
       "pytorch-indexing-slicing",
-      "understanding-dim-in-pytorch",
-      "why-discriminative-learning-came-first"
+      "understanding-broadcasting-in-pytorch",
+      "understanding-dim-in-pytorch"
     ],
     "series": null
   },
@@ -2499,5 +2516,40 @@
       "prev": "momentum-encoder-why-ema-teachers-work",
       "next": "generalist-multimodal-encoders"
     }
+  },
+  "from-red-circle-to-sphere-depth-normals-lighting": {
+    "title": "From a Red Circle to a Sphere: Depth, Surface Normals, and Light",
+    "outlinks": [],
+    "backlinks": [
+      "image-based-lighting-from-environment-maps-to-split-sum-pbr"
+    ],
+    "related": [
+      "image-based-lighting-from-environment-maps-to-split-sum-pbr",
+      "depth-disparity-interactive",
+      "about-atul-singh",
+      "canny-edge-detector-practice",
+      "channel-attention-deep-dive",
+      "classical-supervised-vision-backbones"
+    ],
+    "series": null
+  },
+  "image-based-lighting-from-environment-maps-to-split-sum-pbr": {
+    "title": "Image-Based Lighting: From a Single Point Light to Real-Time PBR Environments",
+    "outlinks": [
+      "from-red-circle-to-sphere-depth-normals-lighting",
+      "sdr-hdr-contrast-comparison",
+      "how-cameras-and-eyes-ses-light-from-spectra-to-illuminants",
+      "hollywood-color-pipeline-dailies-di-show-lut"
+    ],
+    "backlinks": [],
+    "related": [
+      "from-red-circle-to-sphere-depth-normals-lighting",
+      "depth-disparity-interactive",
+      "sdr-hdr-contrast-comparison",
+      "about-atul-singh",
+      "bitmap-gamut-precomputation",
+      "canny-edge-detector-practice"
+    ],
+    "series": null
   }
 }

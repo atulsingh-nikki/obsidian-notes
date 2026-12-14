@@ -34,6 +34,19 @@
       "degree": 0
     },
     {
+      "id": "understanding-broadcasting-in-pytorch",
+      "title": "Understanding Broadcasting in PyTorch: A Practical Guide to Tensor Shapes",
+      "tags": [
+        "pytorch",
+        "deep-learning",
+        "tensors",
+        "python",
+        "computer-vision"
+      ],
+      "group": "pytorch",
+      "degree": 0
+    },
+    {
       "id": "introducing-the-blog",
       "title": "Introducing the Atul Singh Notes Blog",
       "tags": [
@@ -482,7 +495,7 @@
         "spectral-analysis"
       ],
       "group": "computer-vision",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "iitjee_math_to_vision_blog",
@@ -736,7 +749,7 @@
         "quality-assessment"
       ],
       "group": "The Contrast Masterclass",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "understanding-color-balance",
@@ -1013,7 +1026,7 @@
         "aces"
       ],
       "group": "color",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "zeroing-model-weights-differentiability",
@@ -1519,6 +1532,35 @@
       ],
       "group": "Vision Encoders & Representation Learning",
       "degree": 0
+    },
+    {
+      "id": "from-red-circle-to-sphere-depth-normals-lighting",
+      "title": "From a Red Circle to a Sphere: Depth, Surface Normals, and Light",
+      "tags": [
+        "computer-vision",
+        "graphics",
+        "geometry",
+        "lighting",
+        "depth",
+        "interactive"
+      ],
+      "group": "computer-vision",
+      "degree": 1
+    },
+    {
+      "id": "image-based-lighting-from-environment-maps-to-split-sum-pbr",
+      "title": "Image-Based Lighting: From a Single Point Light to Real-Time PBR Environments",
+      "tags": [
+        "computer-vision",
+        "graphics",
+        "lighting",
+        "pbr",
+        "hdr",
+        "rendering",
+        "interactive"
+      ],
+      "group": "computer-vision",
+      "degree": 4
     }
   ],
   "links": [
@@ -2069,6 +2111,22 @@
     {
       "source": "how-vaes-avoid-computing-partition-function",
       "target": "why-discriminative-learning-came-first"
+    },
+    {
+      "source": "image-based-lighting-from-environment-maps-to-split-sum-pbr",
+      "target": "from-red-circle-to-sphere-depth-normals-lighting"
+    },
+    {
+      "source": "image-based-lighting-from-environment-maps-to-split-sum-pbr",
+      "target": "sdr-hdr-contrast-comparison"
+    },
+    {
+      "source": "image-based-lighting-from-environment-maps-to-split-sum-pbr",
+      "target": "how-cameras-and-eyes-ses-light-from-spectra-to-illuminants"
+    },
+    {
+      "source": "image-based-lighting-from-environment-maps-to-split-sum-pbr",
+      "target": "hollywood-color-pipeline-dailies-di-show-lut"
     }
   ]
 }
