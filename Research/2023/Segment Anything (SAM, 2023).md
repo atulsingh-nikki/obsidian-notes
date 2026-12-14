@@ -29,10 +29,13 @@ tags:
   - segmentation
   - foundation-model
   - vision
+  - data-engine
+  - data-curation
 fields:
   - vision
   - segmentation
   - foundation-models
+  - data-centric-ai
 related:
   - "[[RDeAOT (2023)]]"
   - "[[Mask R-CNN]]"
@@ -54,12 +57,12 @@ status: read
 > Train a **promptable segmentation model** on a **web-scale dataset**, enabling zero-shot generalization to unseen objects and domains.
 
 # Method
-- **Backbone**: Vision Transformer (ViT-Huge).  
-- **Promptable interface**:  
-  - Input prompts = points, boxes, or text (later extensions).  
-  - Model outputs masks aligned to prompt.  
-- **Training dataset**: SA-1B, largest segmentation dataset ever created.  
-- **Outputs**: High-quality masks, often at interactive speeds.  
+- **Backbone**: MAE-pretrained Vision Transformer (ViT-B / ViT-L / ViT-H) image encoder paired with a lightweight prompt encoder (points, boxes, masks, text) and ambiguity-aware two-way transformer mask decoder running at interactive speed.
+- **Three-Stage Model-in-the-Loop Data Engine (`SA-1B`: 11M images, 1.1B masks)**:
+  1. **Stage 1 — Assisted-Manual (4.3M masks, 120k images):** Professional annotators interactively label objects in-browser using SAM's live mask predictions and brush/eraser refinements; SAM is retrained 6 times as data grows, cutting average annotation time per mask to ~14 seconds.
+  2. **Stage 2 — Semi-Automatic (+5.9M masks, 180k images):** SAM automatically pre-masks confident prominent objects, and annotators focus solely on labeling the *remaining unannotated* smaller/less-prominent objects — dramatically increasing mask diversity per image (~44 $\to$ ~72 masks/image).
+  3. **Stage 3 — Fully Automatic (1.1B masks, 11M licensed high-res images):** Prompts SAM with a dense $32 \times 32$ point grid (plus zoomed crops), retains masks passing predicted IoU and stability-score thresholds, applies non-maximum suppression (NMS), and blurs faces/license plates for privacy — scaling 99.1% of SA-1B completely autonomously (~100 masks/image).
+- **Outputs**: Ambiguity-aware multi-mask predictions (whole, part, subpart) with IoU confidence scores.
 
 # Results
 - Strong **zero-shot transfer** across domains (medical, scientific, natural images).  

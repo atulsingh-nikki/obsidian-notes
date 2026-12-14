@@ -18,7 +18,7 @@ arxiv: https://arxiv.org/abs/2408.00762
 code: https://ai.meta.com/research/publications/sam-2/
 citations: 200+
 dataset:
-  - SA-V (Segment Anything Video dataset, 51M masks)
+  - SA-V (Segment Anything Video dataset: 50.9K videos, 642.6K masklets, 35.5M masks)
 tags:
   - paper
   - segmentation
@@ -26,10 +26,13 @@ tags:
   - vision
   - video-object-segmentation
   - memory-networks
+  - data-engine
+  - video-data-curation
 fields:
   - vision
   - segmentation
   - video-understanding
+  - data-centric-ai
 related:
   - "[[Segment Anything (SAM, 2023)]]"
   - "[[Video Object Segmentation using Space-Time Memory Networks (STM, 2019)|Space-Time Memory Networks]]"
@@ -48,13 +51,14 @@ status: reading
 > Add a **memory system** to SAM’s promptable segmentation framework, enabling the model to propagate object masks across video frames with interactive editing.
 
 # Method
-- **Architecture**:  
-  - ViT-based encoder (like SAM).  
-  - Prompt encoder (points, boxes, text).  
-  - Mask decoder.  
-  - **Memory module** for video: stores past frame features + masks.  
-- **Dataset**: SA-V — large-scale video segmentation dataset with 51M masks.  
-- **Interface**: Still promptable (points, boxes), extended to video.  
+- **Architecture**:
+  - Hierarchical MAE-pretrained **Hiera** image encoder (replacing SAM's flat ViT for multi-scale efficiency), prompt encoder (points, boxes, masks), occlusion-aware mask decoder, and a **streaming memory attention / memory bank** storing encoded past frame features and predicted masks.
+- **Three-Phase Interactive Video Data Engine (`SA-V`: 50.9K videos, 642.6K masklets, 35.5M masks)**:
+  - *Raw video collection:* Diverse crowd-sourced real-world videos across 47 countries (indoor/outdoor scenes, dynamic camera motion, occlusions, and object parts), privacy-filtered with face/license-plate blurring.
+  - **Phase 1 — SAM per frame:** Annotators annotate every frame independently using image-only SAM + pixel brushes (~37.8 s/frame, slow but high-precision bootstrap).
+  - **Phase 2 — SAM + SAM 2 Mask:** Introduces an early SAM 2 mask-propagator so annotators click on frame 1, propagate temporally, and only correct failure frames (~7.4 s/frame, ~5.1× faster).
+  - **Phase 3 — Full SAM 2 in the loop:** Full promptable SAM 2 with point/box temporal correction loops (~4.5 s/frame, **8.4× faster** than Phase 1), supplemented by automatic masklet mining + human verification to scale to **50.9K videos, 642.6K spatio-temporal masklets, and 35.5M masks** (~53× more masks than any prior VOS dataset).
+- **Interface**: Unified promptable visual segmentation across static images (1-frame videos) and arbitrary-length video streams.
 
 # Results
 - Strong performance on **DAVIS 2017**, **YouTube-VOS**, and long VOS datasets.  

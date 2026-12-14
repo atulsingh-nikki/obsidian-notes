@@ -32,12 +32,42 @@
         "topic": "Other"
       },
       {
+        "title": "Nemotron-CC Transforming Common Crawl into a Refined Long-Horizon Pretraining Dataset",
+        "path": "Research/2025/Nemotron-CC Transforming Common Crawl into a Refined Long-Horizon Pretraining Dataset (2025).md",
+        "topic": "Tracking"
+      },
+      {
         "title": "SigLIP 2 Multilingual Vision-Language Encoders with Improved Semantic Understanding Localization and Dense Features",
         "path": "Research/2025/SigLIP 2 Multilingual Vision-Language Encoders with Improved Semantic Understanding Localization and Dense Features (2025).md",
         "topic": "Segmentation"
       }
     ],
     "2024": [
+      {
+        "title": "Automatic Data Curation for Self-Supervised Learning A Clustering-Based Approach",
+        "path": "Research/2024/Automatic Data Curation for Self-Supervised Learning A Clustering-Based Approach (2024).md",
+        "topic": "Backbones / Representation"
+      },
+      {
+        "title": "Data Filtering Networks DFN",
+        "path": "Research/2024/Data Filtering Networks DFN (2024).md",
+        "topic": "Estimation / Filtering"
+      },
+      {
+        "title": "DataComp-LM DCLM In Search of the Next Generation of Training Sets for Language Models",
+        "path": "Research/2024/DataComp-LM DCLM In Search of the Next Generation of Training Sets for Language Models (2024).md",
+        "topic": "Other"
+      },
+      {
+        "title": "Demystifying CLIP Data MetaCLIP",
+        "path": "Research/2024/Demystifying CLIP Data MetaCLIP (2024).md",
+        "topic": "Backbones / Representation"
+      },
+      {
+        "title": "Dolma An Open Corpus of Three Trillion Tokens for Language Model Pretraining Research",
+        "path": "Research/2024/Dolma An Open Corpus of Three Trillion Tokens for Language Model Pretraining Research (2024).md",
+        "topic": "Other"
+      },
       {
         "title": "MOTRv3 Scalable End-to-End Transformer-Based Multi-Object Tracking",
         "path": "Research/2024/MOTRv3 Scalable End-to-End Transformer-Based Multi-Object Tracking (2024).md",
@@ -47,6 +77,11 @@
         "title": "SAM 2 Segment Anything in Images and Videos",
         "path": "Research/2024/SAM 2 Segment Anything in Images and Videos (2024).md",
         "topic": "Segmentation"
+      },
+      {
+        "title": "The FineWeb Datasets Decanting the Web for the Finest Text Data at Scale",
+        "path": "Research/2024/The FineWeb Datasets Decanting the Web for the Finest Text Data at Scale (2024).md",
+        "topic": "Other"
       }
     ],
     "2023": [
@@ -91,6 +126,16 @@
         "topic": "Backbones / Representation"
       },
       {
+        "title": "DataComp In Search of the Next Generation of Multimodal Datasets",
+        "path": "Research/2023/DataComp In Search of the Next Generation of Multimodal Datasets (2023).md",
+        "topic": "Other"
+      },
+      {
+        "title": "DoReMi Optimizing Data Mixtures Speeds Up Language Model Pretraining",
+        "path": "Research/2023/DoReMi Optimizing Data Mixtures Speeds Up Language Model Pretraining (2023).md",
+        "topic": "Other"
+      },
+      {
         "title": "FlowFormer++ Transformer with Dual-level Global-Local Context for Optical Flow",
         "path": "Research/2023/FlowFormer++ Transformer with Dual-level Global-Local Context for Optical Flow (2023).md",
         "topic": "Generative"
@@ -126,6 +171,11 @@
         "topic": "Segmentation"
       },
       {
+        "title": "SemDeDup Data-Efficient Learning at Web-Scale through Semantic Deduplication",
+        "path": "Research/2023/SemDeDup Data-Efficient Learning at Web-Scale through Semantic Deduplication (2023).md",
+        "topic": "Segmentation"
+      },
+      {
         "title": "SigLIP Sigmoid Loss for Language Image Pre-Training",
         "path": "Research/2023/SigLIP Sigmoid Loss for Language Image Pre-Training (2023).md",
         "topic": "Other"
@@ -158,6 +208,11 @@
         "topic": "Other"
       },
       {
+        "title": "Beyond Neural Scaling Laws Beating Power Law Scaling via Data Pruning",
+        "path": "Research/2022/Beyond Neural Scaling Laws Beating Power Law Scaling via Data Pruning (2022).md",
+        "topic": "Other"
+      },
+      {
         "title": "ByteTrack Multi-Object Tracking By Associating Every Detection Box",
         "path": "Research/2022/ByteTrack Multi-Object Tracking By Associating Every Detection Box (2022).md",
         "topic": "Detection"
@@ -181,6 +236,11 @@
         "title": "DeAOT Decoupling Object Association and Propagation for Transformer-based Video Object Segmentation",
         "path": "Research/2022/DeAOT Decoupling Object Association and Propagation for Transformer-based Video Object Segmentation (2022).md",
         "topic": "Segmentation"
+      },
+      {
+        "title": "Deduplicating Training Data Makes Language Models Better",
+        "path": "Research/2022/Deduplicating Training Data Makes Language Models Better (2022).md",
+        "topic": "Other"
       },
       {
         "title": "DeepGaze III Modeling Human Visual Attention with Transformers",
@@ -1511,5 +1571,5 @@
     "Segmentation",
     "Tracking"
   ],
-  "count": 286
+  "count": 298
 }

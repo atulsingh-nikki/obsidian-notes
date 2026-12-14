@@ -1545,7 +1545,7 @@
         "interactive"
       ],
       "group": "computer-vision",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "image-based-lighting-from-environment-maps-to-split-sum-pbr",
@@ -1560,7 +1560,22 @@
         "interactive"
       ],
       "group": "computer-vision",
-      "degree": 4
+      "degree": 5
+    },
+    {
+      "id": "spherical-harmonics-fourier-analysis-on-the-sphere",
+      "title": "Spherical Harmonics: Fourier Analysis on the Sphere for Graphics and Vision",
+      "tags": [
+        "computer-vision",
+        "graphics",
+        "mathematics",
+        "lighting",
+        "spherical-harmonics",
+        "rendering",
+        "interactive"
+      ],
+      "group": "computer-vision",
+      "degree": 2
     }
   ],
   "links": [
@@ -2118,6 +2133,10 @@
     },
     {
       "source": "image-based-lighting-from-environment-maps-to-split-sum-pbr",
+      "target": "spherical-harmonics-fourier-analysis-on-the-sphere"
+    },
+    {
+      "source": "image-based-lighting-from-environment-maps-to-split-sum-pbr",
       "target": "sdr-hdr-contrast-comparison"
     },
     {
@@ -2127,6 +2146,10 @@
     {
       "source": "image-based-lighting-from-environment-maps-to-split-sum-pbr",
       "target": "hollywood-color-pipeline-dailies-di-show-lut"
+    },
+    {
+      "source": "spherical-harmonics-fourier-analysis-on-the-sphere",
+      "target": "from-red-circle-to-sphere-depth-normals-lighting"
     }
   ]
 }

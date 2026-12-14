@@ -28,25 +28,29 @@ arxiv: "https://arxiv.org/abs/2304.07193"
 code: "https://github.com/facebookresearch/dinov2"
 citations: 2500+
 dataset:
-  - Billion-scale web image corpus (unlabeled)
+  - LVD-142M (curated from 1.2B raw web images + 25 seed datasets)
   - Evaluated on ImageNet, COCO, ADE20K
 tags:
   - paper
   - self-supervised
   - vision-transformer
   - foundation-model
+  - data-curation
+  - deduplication
 fields:
   - vision
   - representation-learning
   - ssl
+  - data-centric-ai
 related:
-  - "[[DINO (2023)]]"
-  - "[[MAE (Masked Autoencoders, 2021)]]"
-  - "[[CLIP (2021)]]"
+  - "[[DINO Emerging Properties in Self-Supervised Vision Transformers (2021)|DINO]]"
+  - "[[CLIP Learning Transferable Visual Models From Natural Language Supervision (2021)|CLIP]]"
+  - "[[Automatic Data Curation for Self-Supervised Learning A Clustering-Based Approach (2024)|Vo et al. SSL Data Curation]]"
+  - "[[V-JEPA 2 Self-Supervised Video Models Enable Understanding Prediction and Planning (2025)|V-JEPA 2]]"
 predecessors:
-  - "[[DINO (2021)]]"
+  - "[[DINO Emerging Properties in Self-Supervised Vision Transformers (2021)|DINO]]"
 successors:
-  - "[[iBOT (2023)]]"
+  - "[[Automatic Data Curation for Self-Supervised Learning A Clustering-Based Approach (2024)|Vo et al. SSL Data Curation]]"
 impact: ⭐⭐⭐⭐⭐
 status: "read"
 ---
@@ -58,14 +62,15 @@ DINOv2 introduced a family of **self-supervised Vision Transformer (ViT) models*
 > Train large ViTs with **self-distillation without labels**, using massive curated image data, to produce robust features that generalize across diverse tasks.
 
 # Method
-- **Architecture**: Vision Transformers (ViT-S, ViT-B, ViT-L, ViT-g).  
-- **Training**:  
-  - Self-distillation with no labels (teacher–student framework).  
-  - Contrastive-like consistency objectives.  
-  - Large-scale, high-quality data curation (filtering noisy web images).  
-- **Evaluation**:  
-  - Linear probing and fine-tuning on ImageNet.  
-  - Transfer to COCO detection, ADE20K segmentation, depth estimation.  
+- **Architecture**: Vision Transformers (ViT-S, ViT-B, ViT-L, ViT-g) with KoLeo regularization, FlashAttention, and functional distillation from ViT-g to smaller backbones.
+- **Automated Data Curation Pipeline (`LVD-142M` from 1.2B Raw Web Images)**:
+  1. **Raw collection & safety filtering:** Starts from ~1.2 billion uncurated web images after URL blocklists, NSFW filtering, and face blurring.
+  2. **Copy-detection deduplication:** Runs an automated self-supervised copy-detection pipeline (SSCD-style embeddings + nearest-neighbor matching) to remove both intra-corpus near-duplicates and any images overlapping downstream evaluation benchmarks (preventing train–test leakage).
+  3. **Self-supervised retrieval & cluster-based curation:** Embeds both the cleaned uncurated pool and **25 curated seed datasets** (including ImageNet-22k, ImageNet-1k, Google Landmarks, and fine-grained/segmentation datasets) using a ViT-H/16 pretrained on ImageNet-22k. For small seed sets, retrieves $N$ nearest neighbors per seed image; for large seed sets, clusters the uncurated pool with distributed $k$-means and samples balanced subsets from clusters matched to seed queries — yielding **LVD-142M** (142M diverse, balanced images without using labels during SSL training).
+- **Training**:
+  - Combines image-level **DINO** self-distillation with patch-level **iBOT** masked image modeling (separate heads) plus Sinkhorn-Knopp centering and KoLeo uniform-spread regularization.
+- **Evaluation**:
+  - Frozen linear probing and k-NN on ImageNet-1k, COCO detection, ADE20K segmentation, monocular depth estimation, and instance retrieval.
 
 # Results
 - Outperformed previous self-supervised methods (DINO, MAE, SimCLR).  

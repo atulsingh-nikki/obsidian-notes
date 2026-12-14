@@ -32,15 +32,18 @@ fields:
   - multimodal
   - datasets
 related:
-  - "[[CLIP (2021)]]"
-  - "[[DALL·E (2021)]]"
-  - "[[Stable Diffusion (2022)]]"
+  - "[[CLIP Learning Transferable Visual Models From Natural Language Supervision (2021)|CLIP]]"
+  - "[[DataComp In Search of the Next Generation of Multimodal Datasets (2023)|DataComp]]"
+  - "[[SemDeDup Data-Efficient Learning at Web-Scale through Semantic Deduplication (2023)|SemDeDup]]"
+  - "[[Demystifying CLIP Data MetaCLIP (2024)|MetaCLIP]]"
+  - "[[Data Filtering Networks DFN (2024)|DFN]]"
 predecessors:
   - "[[Conceptual Captions (2018)]]"
   - "[[YFCC100M (2016)]]"
 successors:
-  - "[[DataComp (2023)]]"
-  - "[[Open multimodal benchmarks (2023+)]]"
+  - "[[DataComp In Search of the Next Generation of Multimodal Datasets (2023)|DataComp]]"
+  - "[[Data Filtering Networks DFN (2024)|DFN]]"
+  - "[[Demystifying CLIP Data MetaCLIP (2024)|MetaCLIP]]"
 impact: ⭐⭐⭐⭐⭐
 status: "read"
 
@@ -53,10 +56,11 @@ status: "read"
 > Scale up **open multimodal datasets** to billions of pairs using **web scraping + CLIP-based filtering**, making it possible for the broader community to train and replicate large-scale vision–language models.
 
 # Method
-- **Data collection**: Web-scraped images with alt-text.  
-- **Filtering**: CLIP similarity scores to ensure caption–image relevance.  
-- **Scaling**: 5.85B pairs, with released subsets (400M, 2B) for accessibility.  
-- **Open release**: Data + tools freely available for research.  
+- **Data collection (Common Crawl WAT parsing):** Parses HTML `<img>` tags and paired `alt`-text from Common Crawl WAT files (~50B+ raw candidate URLs), discarding malformed URLs, tiny images, extreme aspect ratios, and empty captions, then downloading images at scale with `img2dataset`.
+- **Language partitioning:** Routes surviving pairs into three splits — **LAION-2B-en** (2.32B English pairs), **LAION-2B-multi** (2.26B pairs across 100+ other languages), and **LAION-1B-nolang** (1.27B pairs where language cannot be confidently detected, such as product codes or proper names).
+- **CLIP cosine-similarity filtering:** Computes image–text cosine similarity using pre-trained OpenAI CLIP **ViT-B/32** (for English) and multilingual **mCLIP** (for non-English), discarding pairs below **$0.28$** (English) or **$0.26$** (multilingual).
+- **Deduplication & metadata tagging:** Deduplicates exact URL+text pairs and ships auxiliary classifiers/metadata tags — including **aesthetic quality predictors** (powering LAION-Aesthetics subsets used to fine-tune Stable Diffusion), **watermark probability detectors**, and **NSFW safety classifiers** — while releasing URL/caption Parquet indices rather than raw image bytes.
+- **Scaling & open subsets:** 5.85B total pairs, with curated subsets (LAION-400M, LAION-2B, LAION-Aesthetics) plus k-NN search indices (`clip-retrieval`) freely available for research.
 
 # Results
 - Provided the **training corpus for Stable Diffusion** and many other models.  

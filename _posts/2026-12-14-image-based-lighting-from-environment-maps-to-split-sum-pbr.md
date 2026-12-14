@@ -229,7 +229,7 @@ Two properties make $E(\mathbf{n})$ remarkably friendly:
 1. **It is completely independent of view direction $\omega_o$ and material properties.** It depends solely on the surface normal $\mathbf{n}$.
 2. **It is an extreme low-pass filter.** Convolving $L_i$ with the broad clamped-cosine kernel $h(\theta) = \max(0, \cos\theta)$ blurs away every sharp edge in the environment map. Two nearby normals see almost the exact same hemisphere of light.
 
-One option is to precompute $E(\mathbf{n})$ into a tiny low-resolution **irradiance cubemap** (even $32 \times 32$ per face is plenty). An even more elegant solution, introduced to graphics by **Ramamoorthi and Hanrahan (2001)**, expands both $L_i$ and $E$ in **real Spherical Harmonics (SH)** — the spherical analogue of Fourier series.
+One option is to precompute $E(\mathbf{n})$ into a tiny low-resolution **irradiance cubemap** (even $32 \times 32$ per face is plenty). An even more elegant solution, introduced to graphics by **Ramamoorthi and Hanrahan (2001)**, expands both $L_i$ and $E$ in **real Spherical Harmonics (SH)** — the spherical analogue of Fourier series (explored in depth with an interactive 3D lobe and reconstruction lab in [Spherical Harmonics: Fourier Analysis on the Sphere]({{ site.baseurl }}{% link _posts/2026-12-14-spherical-harmonics-fourier-analysis-on-the-sphere.md %})).
 
 ### Projection and Funk-Hecke convolution
 
@@ -456,6 +456,7 @@ Our chain from the previous post has now grown into the core real-time PBR pipel
 
 ## Further reading
 
+- [Spherical Harmonics: Fourier Analysis on the Sphere for Graphics and Vision]({{ site.baseurl }}{% link _posts/2026-12-14-spherical-harmonics-fourier-analysis-on-the-sphere.md %}) — a dedicated interactive deep dive into the $Y_{lm}$ basis lobes, Funk-Hecke convolution, Gibbs ringing, and 3D Gaussian Splatting.
 - [From a Red Circle to a Sphere: Depth, Surface Normals, and Light]({{ site.baseurl }}{% link _posts/2026-11-05-from-red-circle-to-sphere-depth-normals-lighting.md %}) — the direct predecessor to this post, deriving surface height, normals, and single-light diffuse shading.
 - [SDR and HDR Contrast Comparison]({{ site.baseurl }}{% link _posts/2025-12-30-sdr-hdr-contrast-comparison.md %}) and [How Cameras and Eyes See Light]({{ site.baseurl }}{% link _posts/2025-09-22-how-cameras-and-eyes-ses-light-from-spectra-to-illuminants.md %}) — for dynamic range, radiance, and linear-vs-display encoding.
 - [Hollywood Color Pipeline: Dailies, DI, and Show LUTs]({{ site.baseurl }}{% link _posts/2026-02-14-hollywood-color-pipeline-dailies-di-show-lut.md %}) — for ACES and filmic tone-mapping workflows.

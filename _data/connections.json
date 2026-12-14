@@ -787,8 +787,8 @@
       "hollywood-color-pipeline-dailies-di-show-lut",
       "image-based-lighting-from-environment-maps-to-split-sum-pbr",
       "learning-rate-schedulers-intuitions",
-      "taylor-series-expansion-intuition",
-      "what-is-a-hessian-matrix"
+      "spherical-harmonics-fourier-analysis-on-the-sphere",
+      "taylor-series-expansion-intuition"
     ],
     "series": null
   },
@@ -850,8 +850,8 @@
       "about-atul-singh",
       "expected-value-expectation-mathematical-foundations",
       "how-cameras-and-eyes-ses-light-from-spectra-to-illuminants",
-      "unsupervised-learning-contrast-prediction",
-      "from-gradients-to-hessians"
+      "spherical-harmonics-fourier-analysis-on-the-sphere",
+      "unsupervised-learning-contrast-prediction"
     ],
     "series": null
   },
@@ -883,8 +883,8 @@
       "about-atul-singh",
       "expected-value-expectation-mathematical-foundations",
       "how-cameras-and-eyes-ses-light-from-spectra-to-illuminants",
-      "unsupervised-learning-contrast-prediction",
-      "from-gradients-to-hessians"
+      "spherical-harmonics-fourier-analysis-on-the-sphere",
+      "unsupervised-learning-contrast-prediction"
     ],
     "series": null
   },
@@ -1212,7 +1212,7 @@
       "total-variation-brownian-motion",
       "expected-value-expectation-mathematical-foundations",
       "matrix-determinants-leibniz-theorem",
-      "elementary-math-to-vision-algorithms"
+      "spherical-harmonics-fourier-analysis-on-the-sphere"
     ],
     "series": {
       "name": "Stochastic Processes & Diffusion",
@@ -1290,7 +1290,7 @@
       "expected-value-expectation-mathematical-foundations",
       "mathematical-properties-brownian-motion",
       "matrix-determinants-leibniz-theorem",
-      "elementary-math-to-vision-algorithms"
+      "spherical-harmonics-fourier-analysis-on-the-sphere"
     ],
     "series": {
       "name": "Stochastic Processes & Diffusion",
@@ -1511,9 +1511,9 @@
       "depth-maps-computer-vision",
       "from-red-circle-to-sphere-depth-normals-lighting",
       "image-based-lighting-from-environment-maps-to-split-sum-pbr",
+      "spherical-harmonics-fourier-analysis-on-the-sphere",
       "channel-attention-deep-dive",
-      "classical-supervised-vision-backbones",
-      "different-types-of-attention"
+      "classical-supervised-vision-backbones"
     ],
     "series": null
   },
@@ -1586,9 +1586,9 @@
       "signed-volume-geometric-interpretation",
       "evolution-of-optimization-from-equations-to-gradients",
       "bijective-functions-invertibility",
+      "spherical-harmonics-fourier-analysis-on-the-sphere",
       "what-is-a-hessian-matrix",
-      "differential-equations-ode-pde-sde",
-      "elementary-math-to-vision-algorithms"
+      "differential-equations-ode-pde-sde"
     ],
     "series": null
   },
@@ -2521,15 +2521,16 @@
     "title": "From a Red Circle to a Sphere: Depth, Surface Normals, and Light",
     "outlinks": [],
     "backlinks": [
-      "image-based-lighting-from-environment-maps-to-split-sum-pbr"
+      "image-based-lighting-from-environment-maps-to-split-sum-pbr",
+      "spherical-harmonics-fourier-analysis-on-the-sphere"
     ],
     "related": [
       "image-based-lighting-from-environment-maps-to-split-sum-pbr",
+      "spherical-harmonics-fourier-analysis-on-the-sphere",
       "depth-disparity-interactive",
       "about-atul-singh",
       "canny-edge-detector-practice",
-      "channel-attention-deep-dive",
-      "classical-supervised-vision-backbones"
+      "channel-attention-deep-dive"
     ],
     "series": null
   },
@@ -2537,18 +2538,40 @@
     "title": "Image-Based Lighting: From a Single Point Light to Real-Time PBR Environments",
     "outlinks": [
       "from-red-circle-to-sphere-depth-normals-lighting",
+      "spherical-harmonics-fourier-analysis-on-the-sphere",
       "sdr-hdr-contrast-comparison",
       "how-cameras-and-eyes-ses-light-from-spectra-to-illuminants",
       "hollywood-color-pipeline-dailies-di-show-lut"
     ],
-    "backlinks": [],
+    "backlinks": [
+      "spherical-harmonics-fourier-analysis-on-the-sphere"
+    ],
     "related": [
+      "spherical-harmonics-fourier-analysis-on-the-sphere",
       "from-red-circle-to-sphere-depth-normals-lighting",
       "depth-disparity-interactive",
       "sdr-hdr-contrast-comparison",
       "about-atul-singh",
-      "bitmap-gamut-precomputation",
-      "canny-edge-detector-practice"
+      "bitmap-gamut-precomputation"
+    ],
+    "series": null
+  },
+  "spherical-harmonics-fourier-analysis-on-the-sphere": {
+    "title": "Spherical Harmonics: Fourier Analysis on the Sphere for Graphics and Vision",
+    "outlinks": [
+      "image-based-lighting-from-environment-maps-to-split-sum-pbr",
+      "from-red-circle-to-sphere-depth-normals-lighting"
+    ],
+    "backlinks": [
+      "image-based-lighting-from-environment-maps-to-split-sum-pbr"
+    ],
+    "related": [
+      "image-based-lighting-from-environment-maps-to-split-sum-pbr",
+      "from-red-circle-to-sphere-depth-normals-lighting",
+      "depth-disparity-interactive",
+      "elementary-math-to-vision-algorithms",
+      "iitjee_math_to_vision_blog",
+      "about-atul-singh"
     ],
     "series": null
   }
