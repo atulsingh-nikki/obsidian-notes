@@ -2221,6 +2221,19 @@ html.theme-light .theme-toggle__icon::before { content: "\1F319"; }
 }
 .chain-backlinks__list a:hover { border-style: solid; background: var(--accent-soft); }
 
+.chain-comments {
+  padding-top: 2rem;
+  border-top: 1px solid var(--border);
+}
+.chain-comments__note {
+  margin: -0.4rem 0 1.25rem;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+.giscus-wrapper {
+  min-height: 120px;
+}
+
 .note-card__tags { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-top: auto; }
 .note-card__tag { font-size: 0.72rem; color: var(--text-muted); background: var(--accent-soft); padding: 0.1rem 0.45rem; border-radius: 999px; }
 

@@ -46,3 +46,18 @@ defaults:
 # Configure Google Analytics by setting a measurement ID.
 # Update this value to change the property that receives traffic metrics.
 google_analytics: G-3X6LQQ24YV
+
+# Giscus comments (powered by GitHub Discussions — zero backend hosting).
+# Set category_id after enabling Discussions on the repository.
+giscus:
+  repo: "atulsingh-nikki/obsidian-notes"
+  repo_id: "R_kgDOPqxVNw"
+  category: "Announcements"
+  category_id: "DIC_kwDOPqxVN84DNagA"
+  mapping: "pathname"
+  strict: "0"
+  reactions_enabled: "1"
+  input_position: "top"
+  lang: "en"
+  light_theme: "light"
+  dark_theme: "dark_dimmed"

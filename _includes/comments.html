@@ -1,0 +1,72 @@
+{%- if site.giscus and site.giscus.repo and site.giscus.repo_id != "" and site.giscus.category_id != "" and page.comments != false -%}
+<section class="chain-section chain-comments" id="comments" aria-label="Comments">
+  <h2 class="chain-section__title">Comments</h2>
+  <p class="chain-comments__note">Sign in with GitHub to leave a comment or react. Discussions are hosted directly in the site repository.</p>
+  <div class="giscus-wrapper" id="giscusContainer"></div>
+  <script>
+    (function () {
+      var container = document.getElementById('giscusContainer');
+      if (!container) return;
+
+      var lightTheme = {{ site.giscus.light_theme | default: 'light' | jsonify }};
+      var darkTheme = {{ site.giscus.dark_theme | default: 'dark_dimmed' | jsonify }};
+
+      function getGiscusTheme() {
+        var root = document.documentElement;
+        if (root.classList.contains('theme-dark')) return darkTheme;
+        if (root.classList.contains('theme-light')) return lightTheme;
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        return prefersDark ? darkTheme : lightTheme;
+      }
+
+      function sendGiscusTheme(theme) {
+        var iframe = document.querySelector('iframe.giscus-frame');
+        if (!iframe || !iframe.contentWindow) return;
+        iframe.contentWindow.postMessage(
+          { giscus: { setConfig: { theme: theme } } },
+          'https://giscus.app'
+        );
+      }
+
+      var script = document.createElement('script');
+      script.src = 'https://giscus.app/client.js';
+      script.async = true;
+      script.crossOrigin = 'anonymous';
+      script.setAttribute('data-repo', {{ site.giscus.repo | jsonify }});
+      script.setAttribute('data-repo-id', {{ site.giscus.repo_id | jsonify }});
+      script.setAttribute('data-category', {{ site.giscus.category | default: 'Announcements' | jsonify }});
+      script.setAttribute('data-category-id', {{ site.giscus.category_id | jsonify }});
+      script.setAttribute('data-mapping', {{ site.giscus.mapping | default: 'pathname' | jsonify }});
+      script.setAttribute('data-strict', {{ site.giscus.strict | default: '0' | jsonify }});
+      script.setAttribute('data-reactions-enabled', {{ site.giscus.reactions_enabled | default: '1' | jsonify }});
+      script.setAttribute('data-emit-metadata', '0');
+      script.setAttribute('data-input-position', {{ site.giscus.input_position | default: 'top' | jsonify }});
+      script.setAttribute('data-theme', getGiscusTheme());
+      script.setAttribute('data-lang', {{ site.giscus.lang | default: 'en' | jsonify }});
+      script.setAttribute('data-loading', 'lazy');
+      container.appendChild(script);
+
+      // Sync Giscus theme when the site theme toggle updates <html class="theme-*">.
+      var observer = new MutationObserver(function () {
+        sendGiscusTheme(getGiscusTheme());
+      });
+      observer.observe(document.documentElement, {
+        attributes: true,
+        attributeFilter: ['class']
+      });
+
+      if (window.matchMedia) {
+        var mq = window.matchMedia('(prefers-color-scheme: dark)');
+        if (mq.addEventListener) {
+          mq.addEventListener('change', function () {
+            sendGiscusTheme(getGiscusTheme());
+          });
+        }
+      }
+    })();
+  </script>
+  <noscript>
+    <p class="chain-comments__note">Enable JavaScript to view or post comments via GitHub Discussions.</p>
+  </noscript>
+</section>
+{%- endif -%}
